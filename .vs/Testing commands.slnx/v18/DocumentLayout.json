@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ReMarkt\\source\\repos\\Testing commands\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30FA5189-24A5-0A6E-5005-14060CFFB944}|Testing commands\\Testing commands.csproj|c:\\users\\remarkt\\source\\repos\\testing commands\\testing commands\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30FA5189-24A5-0A6E-5005-14060CFFB944}|Testing commands\\Testing commands.csproj|solutionrelative:testing commands\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ReMarkt\\source\\repos\\Testing commands\\Testing commands\\Program.cs",
+              "RelativeDocumentMoniker": "Testing commands\\Program.cs",
+              "ToolTip": "C:\\Users\\ReMarkt\\source\\repos\\Testing commands\\Testing commands\\Program.cs",
+              "RelativeToolTip": "Testing commands\\Program.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAAABkBAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:31:05.136Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
